@@ -20,7 +20,7 @@ Pour tester: `ruby -v`
 
 Pour tester `rails -v`
 
-# Installation d'Angualar2+
+# Installation d'Angular2+
 
 ## Linux (debian / ubuntu)
 
